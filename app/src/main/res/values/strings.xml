@@ -1,0 +1,5 @@
+<resources>
+    <string name="titulo_app">Portal de Evidencias</string>
+    <string name="btn_nueva_evidencia">Nueva evidencia</string>
+    <string name="app_name">PortalEvidencias</string>
+</resources>

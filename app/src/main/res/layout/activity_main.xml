@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/gris_fondo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:text="Portal de Evidencias"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/azul_principal" />
+
+    <Button
+        android:id="@+id/btnPerfil"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Perfil"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnFormacionAcademica"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Formación académica"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnFormacionExtracurricular"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Formación extracurricular"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnExperiencia"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Experiencia laboral"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnProyectos"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Proyectos / Prácticas"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnHabilidades"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Habilidades"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnIntereses"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Intereses"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/btnImprimirCV"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Imprimir CV"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>

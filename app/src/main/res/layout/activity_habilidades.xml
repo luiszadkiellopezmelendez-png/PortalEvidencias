@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/gris_fondo">
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@null"
+        android:text="‹ Volver"
+        android:textColor="@color/azul_principal" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Habilidades"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/azul_principal" />
+
+    <TextView
+        android:id="@+id/tvMensaje"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Cambios guardados"
+        android:textColor="@color/azul_principal"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <CheckBox
+        android:id="@+id/cbComunicacion"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Comunicación" />
+
+    <CheckBox
+        android:id="@+id/cbCompromiso"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Compromiso" />
+
+    <CheckBox
+        android:id="@+id/cbLiderazgo"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Liderazgo" />
+
+    <CheckBox
+        android:id="@+id/cbAnalizarDatos"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Analizar datos" />
+
+    <CheckBox
+        android:id="@+id/cbAdministrarBd"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Administrar bases de datos" />
+
+    <Button
+        android:id="@+id/btnGuardarHabilidades"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="24dp"
+        android:text="Guardar"
+        android:background="@drawable/boton_redondeado"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
